@@ -1,0 +1,7 @@
+6
+1 Toyota Yaris L-AB1234 E 2020 35.00 1
+2 Volkswagen Polo L-CD5678 E 2021 40.00 0
+3 Volkswagen Golf L-EF9012 S 2022 60.00 0
+4 Toyota Corolla L-GH3456 S 2023 65.00 1
+6 Mercedes-Benz Vito L-KL1234 V 2021 100.00 1
+5 BMW 5Series L-IJ7890 L 2022 120.00 1
